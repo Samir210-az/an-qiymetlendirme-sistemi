@@ -1,5 +1,5 @@
 /* =====================================================================
-   AN Psixoloji Mərkəzi — Tətbiq məntiqi (AZ / RU / EN)
+   SECURITY GROUP — Tətbiq məntiqi (AZ / RU / EN)
    Məzmun data.js (window.DATA) faylındadır.
    ===================================================================== */
 (function(){
